@@ -1,0 +1,119 @@
+/* Light Mode */
+
+body {
+    background-color: #f5f7fb;
+    transition: 0.3s ease;
+}
+
+.card {
+    border-radius: 15px;
+    transition: 0.3s ease;
+    overflow: hidden;
+}
+
+.table {
+    margin-bottom: 0;
+    min-width: 700px;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+}
+
+.student-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Dark Mode */
+
+.dark-mode body {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode .card {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.dark-mode .table {
+    color: white;
+}
+
+.dark-mode .table-dark {
+    background-color: #000;
+}
+
+.dark-mode .form-control {
+    background-color: #2c2c2c;
+    color: white;
+    border: 1px solid #555;
+}
+
+.dark-mode .form-control::placeholder {
+    color: #ccc;
+}
+
+.dark-mode .btn-light {
+    background-color: #333;
+    color: white;
+    border: none;
+}
+
+.dark-mode .navbar {
+    background-color: #000 !important;
+}
+
+.dark-mode a {
+    color: #90caf9;
+}
+
+img {
+    max-width: 100%;
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .navbar-brand {
+        font-size: 1rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    .table {
+        min-width: 650px;
+        font-size: 14px;
+    }
+
+    .student-img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .action-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .btn-sm {
+        width: 100%;
+    }
+}
